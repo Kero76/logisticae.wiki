@@ -11,6 +11,14 @@
 - [V0.1.0 - Mathematicae update](#v010---mathematicae-update)
   - [Features](#features-3)
 
+### V0.5.0 - Unnamed update
+
+*Currently in development*
+
+#### Features
+
+- [Mathematics] - Implementation of the Fibonacci Number
+
 ### V0.4.0 - Documentae update
 
 *Release on January 11, 2020*
