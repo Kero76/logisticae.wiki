@@ -17,7 +17,8 @@
 
 #### Features
 
-- [Mathematics] - Implementation of the Fibonacci Number
+- [Mathematics] - Implementation of the *Fibonacci Number*
+- [Mathematics] - Implementation of a method to check if a number is a *Cyclop Number*
 
 ### V0.4.0 - Documentae update
 
@@ -25,10 +26,10 @@
 
 #### Features
 
-- [Physics] - Add degree converter to convert Celsius, Fahrenheit or Kelvin into another one.
-- [Mathematics] - Implementation of Lucas-Lehmer algorithm.
-- [Mathematics] - Implementation of isPrimeNumber method.
-- [Mathematics] - Implementation of the line slope computation.
+- [Physics] - Add *degree converter* to convert Celsius, Fahrenheit or Kelvin into another one.
+- [Mathematics] - Implementation of *Lucas-Lehmer algorithm*.
+- [Mathematics] - Implementation of *isPrimeNumber method*.
+- [Mathematics] - Implementation of the *line slope computation*.
 
 #### Developer's features
 
@@ -52,8 +53,8 @@
 
 #### Features
 
-- Implementation of an algorithm to reverse a text.
-- Implementation of an algorithm to check if a text is a palindrome.
+- Implementation of an algorithm to *reverse a text*.
+- Implementation of an algorithm to check if a *text is a palindrome*.
 
 --- 
 
@@ -63,8 +64,8 @@
 
 #### Features
 
-- Implementation of a simple converter to convert distance, liter or weight unit into another one.
-- Implementation of the Ohm's law.
+- Implementation of a simple *converter to convert distance, liter or weight* unit into another one.
+- Implementation of the *Ohm's law*.
 
 --- 
 
@@ -76,7 +77,7 @@
 
 - Initial configuration project.
 - Add the following *mathematics* algorithms :
-  - Pythagorean Theorem and his converse.
-  - Intercept Theorem  also known as Thales's Theorem and his converse.
-  - Euclidean algorithm to compute the Greatest Common Divisor between 2 numbers.
-  - LCM algorithm to compute the Least Common Multiple between 2 numbers.
+  - *Pythagorean Theorem* and his *converse*.
+  - *Intercept Theorem*  also known as Thales's Theorem and his *converse*.
+  - *Euclidean algorithm* to compute the Greatest Common Divisor between 2 numbers.
+  - *LCM algorithm* to compute the Least Common Multiple between 2 numbers.
